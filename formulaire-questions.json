@@ -1,0 +1,38 @@
+{
+  "lastUpdated": "2025-01-17T16:30:00Z",
+  "version": "1.0",
+  "formConfig": {
+    "title": "Posez vos questions islamiques",
+    "description": "Formulaire pour poser des questions sur l'Islam, le Coran, les Hadiths et la pratique religieuse",
+    "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSexample-form-id/viewform",
+    "isActive": true,
+    "language": "fr",
+    "categories": [
+      "Coran et Tafsir",
+      "Hadith et Sunnah",
+      "Fiqh (Jurisprudence)",
+      "Aqidah (Croyance)",
+      "Spiritualité",
+      "Pratiques religieuses",
+      "Histoire islamique",
+      "Langue arabe",
+      "Autres questions"
+    ]
+  },
+  "settings": {
+    "openInNewTab": false,
+    "showConfirmation": false,
+    "confirmationMessage": "",
+    "buttonText": "Posez une question",
+    "buttonIcon": "help-circle",
+    "buttonColor": "blue",
+    "showInPopup": true,
+    "popupTitle": "Posez votre question islamique"
+  },
+  "metadata": {
+    "maintainer": "BadrDine Team",
+    "contact": "questions@badrdine.com",
+    "responseTime": "24-48 heures",
+    "supportedLanguages": ["Français", "Arabe"]
+  }
+}
