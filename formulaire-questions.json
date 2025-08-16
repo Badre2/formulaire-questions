@@ -4,7 +4,7 @@
   "formConfig": {
     "title": "Posez vos questions islamiques",
     "description": "Formulaire pour poser des questions sur l'Islam, le Coran, les Hadiths et la pratique religieuse",
-    "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSexample-form-id/viewform",
+    "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd94MlbjTrccXc1J6AkQnvTFNNbOI2w3IqA0CyhzMdqunC9IQ/viewform?usp=dialog",
     "isActive": true,
     "language": "fr",
     "categories": [
